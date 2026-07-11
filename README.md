@@ -102,9 +102,9 @@ Make sure you have the following packages installed:
    git clone https://github.com/bharathsooryaa/chest-x-ray-lungs-segmentation.git
    cd chest-x-ray-lungs-segmentation
    ```
-2. Open the notebook `new_seg.ipynb`:
+2. Open the notebook `segmentation_notebook.ipynb`:
    ```bash
-   jupyter notebook new_seg.ipynb
+   jupyter notebook segmentation_notebook.ipynb
    ```
 3. Update the dataset directory path in the first code cell to point to your local chest X-ray directory:
    ```python
